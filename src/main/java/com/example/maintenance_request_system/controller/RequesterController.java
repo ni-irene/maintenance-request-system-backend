@@ -56,7 +56,7 @@ public class RequesterController {
         return ResponseEntity.ok(message);
     }
 
-    @GetMapping("/by-lastname")
+    @GetMapping("/by-last-name")
     public ResponseEntity<List<Requester>> findByLastName(@RequestParam String lastName) {
         return ResponseEntity.ok(requesterService.findByLastName(lastName));
     }
